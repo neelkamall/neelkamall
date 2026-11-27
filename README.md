@@ -25,6 +25,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white" />
 </p>
 
 <p align="center"><b>Backend</b></p>
@@ -32,18 +33,40 @@
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=json&logoColor=white" />
+  <img src="https://img.shields.io/badge/MVC_Architecture-6E40C9?style=for-the-badge&logoColor=white" />
 </p>
 
 <p align="center"><b>Databases</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" />
 </p>
 
-<p align="center"><b>Tools</b></p>
+<p align="center"><b>AI & LLMs</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Google_Gemini_SDK-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLM_Token_%26_Context_Management-FF6F00?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG_(Learning)-0A66C2?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain_(Learning)-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agentic_AI_(Learning)-6E40C9?style=for-the-badge&logoColor=white" />
+</p>
+
+<p align="center"><b>Auth & Security</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/JWT_(Access_+_Refresh)-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bcrypt-3B82F6?style=for-the-badge&logoColor=white" />
+</p>
+
+<p align="center"><b>Tools & Deployment</b></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
